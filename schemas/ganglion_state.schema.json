@@ -14,7 +14,19 @@
     "split_brain_quarantine",
     "coupling_condition_number",
     "drift_frozen",
-    "overwrite_active"
+    "overwrite_active",
+    "shi_curv",
+    "psi_therm",
+    "synthesis_a",
+    "s_omega",
+    "phi_newton",
+    "phi_einstein",
+    "kappa_q",
+    "c_q",
+    "g_ugpe_full",
+    "drift_total",
+    "alpha_eff",
+    "ldow_triggered"
   ],
   "properties": {
     "ganglion_id": { "type": "string", "minLength": 1 },
@@ -27,7 +39,19 @@
     "split_brain_quarantine": { "type": "boolean" },
     "coupling_condition_number": { "type": "number", "minimum": 1.0 },
     "drift_frozen": { "type": "boolean" },
-    "overwrite_active": { "type": "boolean" }
+    "overwrite_active": { "type": "boolean" },
+    "shi_curv": { "type": "number", "minimum": 0.0 },
+    "psi_therm": { "type": "number", "minimum": 0.0 },
+    "synthesis_a": { "type": "number", "minimum": 0.0 },
+    "s_omega": { "type": "number" },
+    "phi_newton": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+    "phi_einstein": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+    "kappa_q": { "type": "number", "minimum": -1.0, "maximum": 1.0 },
+    "c_q": { "type": "number", "exclusiveMinimum": 0.0 },
+    "g_ugpe_full": { "type": "number" },
+    "drift_total": { "type": "number", "minimum": 0.0 },
+    "alpha_eff": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+    "ldow_triggered": { "type": "boolean" }
   },
   "additionalProperties": false
 }
