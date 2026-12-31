@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://celsiustechmediagroup.co.za/schemas/ganglion_state.schema.json",
+  "title": "GanglionState",
+  "type": "object",
+  "required": [
+    "ganglion_id",
+    "sandbox_id",
+    "cycle_budget",
+    "cycles_remaining",
+    "tick",
+    "timestamp_utc",
+    "autonomy_ttl_ms",
+    "split_brain_quarantine",
+    "coupling_condition_number",
+    "drift_frozen",
+    "overwrite_active"
+  ],
+  "properties": {
+    "ganglion_id": { "type": "string", "minLength": 1 },
+    "sandbox_id": { "type": "integer", "minimum": 0, "maximum": 5 },
+    "cycle_budget": { "type": "integer", "const": 6000 },
+    "cycles_remaining": { "type": "integer", "minimum": 0, "maximum": 6000 },
+    "tick": { "type": "integer", "minimum": 0 },
+    "timestamp_utc": { "type": "string", "format": "date-time" },
+    "autonomy_ttl_ms": { "type": "integer", "minimum": 0 },
+    "split_brain_quarantine": { "type": "boolean" },
+    "coupling_condition_number": { "type": "number", "minimum": 1.0 },
+    "drift_frozen": { "type": "boolean" },
+    "overwrite_active": { "type": "boolean" }
+  },
+  "additionalProperties": false
+}
