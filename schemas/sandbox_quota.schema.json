@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://celsiustechmediagroup.co.za/schemas/sandbox_quota.schema.json",
+  "title": "SandboxQuotaPool",
+  "type": "object",
+  "required": [
+    "sandbox_count",
+    "ratio_numerator",
+    "cycles_per_sandbox",
+    "total_sandbox_cycles",
+    "mantle_overflow_cycles",
+    "ceiling_cycles"
+  ],
+  "properties": {
+    "sandbox_count": { "type": "integer", "const": 6 },
+    "ratio_numerator": { "type": "integer", "const": 1 },
+    "cycles_per_sandbox": { "type": "integer", "const": 6000 },
+    "total_sandbox_cycles": { "type": "integer", "const": 36000 },
+    "mantle_overflow_cycles": { "type": "integer", "minimum": 0 },
+    "ceiling_cycles": { "type": "integer", "minimum": 36000 }
+  },
+  "additionalProperties": false
+}
