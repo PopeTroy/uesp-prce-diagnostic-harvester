@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://celsiustechmediagroup.co.za/schemas/equations.schema.json",
+  "title": "SymbolicDiagnosticEquations",
+  "type": "object",
+  "required": [
+    "ugpe_expression",
+    "dimensional_overwrite_expression",
+    "max_overwrite_gain",
+    "require_integrity_proof"
+  ],
+  "properties": {
+    "ugpe_expression": { "type": "string", "minLength": 1 },
+    "dimensional_overwrite_expression": { "type": "string", "minLength": 1 },
+    "max_overwrite_gain": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+    "require_integrity_proof": { "type": "boolean", "const": true }
+  },
+  "additionalProperties": false
+}
