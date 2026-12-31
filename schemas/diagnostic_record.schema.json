@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://celsiustechmediagroup.co.za/schemas/diagnostic_record.schema.json",
+  "title": "DiagnosticRecord",
+  "type": "object",
+  "required": [
+    "fingerprint",
+    "sandbox_id",
+    "trace_id",
+    "source",
+    "timestamp_utc",
+    "split_brain_flag",
+    "invariants_failed",
+    "excerpt"
+  ],
+  "properties": {
+    "fingerprint": { "type": "string", "pattern": "^[a-f0-9]{16,64}$" },
+    "sandbox_id": { "type": "integer", "minimum": 0, "maximum": 5 },
+    "trace_id": { "type": "string", "minLength": 1 },
+    "source": { "type": "string", "minLength": 1 },
+    "timestamp_utc": { "type": "string", "format": "date-time" },
+    "split_brain_flag": { "type": "boolean" },
+    "invariants_failed": { "type": "array", "items": { "type": "string" } },
+    "excerpt": { "type": "string" },
+    "resolution_diff": { "type": ["string", "null"] }
+  },
+  "additionalProperties": false
+}
